@@ -1,0 +1,72 @@
+
+src\app\api\appointments\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\appointments\route.ts:38:export async function POST(request: NextRequest) {
+src\app\api\appointments\route.ts:62:export async function PUT(request: NextRequest) {
+src\app\api\appointments\route.ts:81:export async function DELETE(request: NextRequest) {
+src\app\api\assessments\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\assessments\route.ts:35:export async function POST(request: NextRequest) {
+src\app\api\assessments\route.ts:57:export async function PUT(request: NextRequest) {
+src\app\api\assessments\route.ts:72:export async function DELETE(request: NextRequest) {
+src\app\api\attendance\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\attendance\route.ts:41:export async function POST(request: NextRequest) {
+src\app\api\attendance\route.ts:58:export async function DELETE(request: NextRequest) {
+src\app\api\branches\route.ts:5:export async function GET() {
+src\app\api\branches\route.ts:27:export async function POST(request: NextRequest) {
+src\app\api\branches\route.ts:53:export async function PUT(request: NextRequest) {
+src\app\api\branches\route.ts:75:export async function DELETE(request: NextRequest) {
+src\app\api\dashboard\route.ts:4:// GET /api/dashboard
+src\app\api\dashboard\route.ts:5:export async function GET(request: NextRequest) {
+src\app\api\employees\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\employees\route.ts:38:export async function POST(request: NextRequest) {
+src\app\api\employees\route.ts:79:export async function PUT(request: NextRequest) {
+src\app\api\employees\route.ts:94:export async function DELETE(request: NextRequest) {
+src\app\api\expenses\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\expenses\route.ts:40:export async function POST(request: NextRequest) {
+src\app\api\expenses\route.ts:65:export async function PUT(request: NextRequest) {
+src\app\api\expenses\route.ts:81:export async function DELETE(request: NextRequest) {
+src\app\api\invoices\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\invoices\route.ts:38:export async function POST(request: NextRequest) {
+src\app\api\invoices\route.ts:90:export async function PUT(request: NextRequest) {
+src\app\api\invoices\route.ts:102:export async function DELETE(request: NextRequest) {
+src\app\api\leads\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\leads\route.ts:38:export async function POST(request: NextRequest) {
+src\app\api\leads\route.ts:61:export async function PUT(request: NextRequest) {
+src\app\api\leads\route.ts:73:export async function DELETE(request: NextRequest) {
+src\app\api\leaves\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\leaves\route.ts:33:export async function POST(request: NextRequest) {
+src\app\api\leaves\route.ts:57:export async function PUT(request: NextRequest) {
+src\app\api\leaves\route.ts:76:export async function DELETE(request: NextRequest) {
+src\app\api\packages\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\packages\route.ts:25:export async function POST(request: NextRequest) {
+src\app\api\packages\route.ts:48:export async function PUT(request: NextRequest) {
+src\app\api\packages\route.ts:60:export async function DELETE(request: NextRequest) {
+src\app\api\packages\route.ts:73:export async function PATCH(request: NextRequest) {
+src\app\api\patients\route.ts:4:// GET /api/patients
+src\app\api\patients\route.ts:5:export async function GET(request: NextRequest) {
+src\app\api\patients\route.ts:41:// POST /api/patients
+src\app\api\patients\route.ts:42:export async function POST(request: NextRequest) {
+src\app\api\patients\route.ts:91:// PUT /api/patients
+src\app\api\patients\route.ts:92:export async function PUT(request: NextRequest) {
+src\app\api\patients\route.ts:114:// DELETE /api/patients?id=xxx
+src\app\api\patients\route.ts:115:export async function DELETE(request: NextRequest) {
+src\app\api\payments\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\payments\route.ts:57:export async function POST(request: NextRequest) {
+src\app\api\payments\route.ts:105:export async function DELETE(request: NextRequest) {
+src\app\api\payroll\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\payroll\route.ts:44:export async function POST(request: NextRequest) {
+src\app\api\payroll\route.ts:96:export async function PUT(request: NextRequest) {
+src\app\api\seed\route.ts:5:export async function POST(request: NextRequest) {
+src\app\api\sessions\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\sessions\route.ts:33:export async function POST(request: NextRequest) {
+src\app\api\sessions\route.ts:72:export async function PUT(request: NextRequest) {
+src\app\api\settings\route.ts:4:export async function GET() {
+src\app\api\settings\route.ts:18:export async function PUT(request: NextRequest) {
+src\app\api\users\route.ts:5:export async function GET(request: NextRequest) {
+src\app\api\users\route.ts:34:export async function POST(request: NextRequest) {
+src\app\api\users\route.ts:87:export async function PUT(request: NextRequest) {
+src\app\api\users\route.ts:133:export async function DELETE(request: NextRequest) {
+src\app\api\whatsapp-logs\route.ts:4:export async function GET(request: NextRequest) {
+src\app\api\whatsapp-logs\route.ts:25:export async function POST(request: NextRequest) {
+
+
+
